@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#2563EB</color>
+    <!-- The same as the app's own background, so starting up doesn't flash. -->
+    <color name="window_background">#FFFFFF</color>
+</resources>

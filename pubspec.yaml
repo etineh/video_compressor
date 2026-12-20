@@ -1,0 +1,49 @@
+name: video_compressor
+description: "Make videos smaller on your phone, without uploading them."
+publish_to: 'none'
+
+# Raise the number after + for every upload to Google Play.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Picking: both image_picker packages are needed to switch on Android's photo picker.
+  image_picker: ^1.2.3
+  image_picker_android: ^0.8.13
+  image_picker_platform_interface: ^2.11.0
+
+  # Compressing: our changed copy, see packages/video_compress/CHANGELOG.md.
+  video_compress:
+    path: packages/video_compress
+
+  # Preview.
+  video_player: ^2.10.0
+  chewie: ^1.10.0
+
+  # Save and share.
+  gal: ^2.3.2
+  share_plus: ^13.0.0
+
+  wakelock_plus: ^1.3.0
+  package_info_plus: ^10.0.0
+  path_provider: ^2.1.5
+  # 2.3 brings a native library this app has no use for.
+  path_provider_android: '>=2.2.23 <2.3.0'
+  path: ^1.9.0
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/

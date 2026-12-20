@@ -1,0 +1,22 @@
+name: video_compress
+description: Compress video, remove audio and get video thumbnails. A changed copy of video_compress 3.1.4 (see CHANGELOG.md).
+version: 3.1.4
+homepage: https://github.com/jonataslaw/VideoCompress
+publish_to: none
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=2.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.video_compress
+        pluginClass: VideoCompressPlugin
+      ios:
+        pluginClass: VideoCompressPlugin
